@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Conditions and Loops</title>
+</head>
+<body>
+
+<h1>JavaScript Conditional Statements and Loops</h1>
+
+<script>
+    // CONDITIONAL STATEMENTS
+    let num = 10;
+
+    document.write("<h2>Conditional Statements</h2>");
+
+    if (num > 0) {
+        document.write("Number is Positive<br>");
+    } else if (num < 0) {
+        document.write("Number is Negative<br>");
+    } else {
+        document.write("Number is Zero<br>");
+    }
+
+    // SWITCH CASE
+    let day = 3;
+    document.write("<br>Switch Case Result: ");
+
+    switch (day) {
+        case 1:
+            document.write("Monday");
+            break;
+        case 2:
+            document.write("Tuesday");
+            break;
+        case 3:
+            document.write("Wednesday");
+            break;
+        default:
+            document.write("Invalid Day");
+    }
+
+    // FOR LOOP
+    document.write("<h2>For Loop</h2>");
+    for (let i = 1; i <= 5; i++) {
+        document.write(i + "<br>");
+    }
+
+    // WHILE LOOP
+    document.write("<h2>While Loop</h2>");
+    let j = 1;
+    while (j <= 5) {
+        document.write(j + "<br>");
+        j++;
+    }
+
+    // DO-WHILE LOOP
+    document.write("<h2>Do-While Loop</h2>");
+    let k = 1;
+    do {
+        document.write(k + "<br>");
+        k++;
+    } while (k <= 5);
+
+</script>
+
+</body>
+</html>

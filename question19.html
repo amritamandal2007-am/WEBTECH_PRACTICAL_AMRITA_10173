@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canvas Drawing Example</title>
+</head>
+<body>
+
+<h1>Canvas Drawing</h1>
+
+<canvas id="myCanvas" width="400" height="300" style="border:1px solid black;">
+    Your browser does not support canvas.
+</canvas>
+
+<script>
+    let canvas = document.getElementById("myCanvas");
+    let ctx = canvas.getContext("2d");
+
+    // Draw a filled rectangle
+    ctx.fillStyle = "blue";
+    ctx.fillRect(20, 20, 120, 80);
+
+    // Draw a rectangle border
+    ctx.strokeStyle = "red";
+    ctx.strokeRect(170, 20, 120, 80);
+
+    // Draw a filled circle
+    ctx.beginPath();
+    ctx.arc(100, 200, 40, 0, 2 * Math.PI);
+    ctx.fillStyle = "green";
+    ctx.fill();
+
+    // Draw a line
+    ctx.beginPath();
+    ctx.moveTo(200, 150);
+    ctx.lineTo(350, 250);
+    ctx.strokeStyle = "black";
+    ctx.stroke();
+</script>
+
+</body>
+</html>

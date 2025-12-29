@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Functions and Scope</title>
+</head>
+<body>
+
+<h1>User-Defined Functions and Scope Demo</h1>
+
+<script>
+    // GLOBAL SCOPE
+    var globalVar = "I am a global var";
+    let globalLet = "I am a global let";
+    const globalConst = "I am a global const";
+
+    // USER-DEFINED FUNCTION
+    function showGlobalScope() {
+        document.write("<h2>Global Scope</h2>");
+        document.write(globalVar + "<br>");
+        document.write(globalLet + "<br>");
+        document.write(globalConst + "<br>");
+    }
+
+    // FUNCTION SCOPE
+    function functionScopeDemo() {
+        var a = 10;      // function scope
+        let b = 20;      // function scope
+        const c = 30;    // function scope
+
+        document.write("<h2>Function Scope</h2>");
+        document.write("a = " + a + "<br>");
+        document.write("b = " + b + "<br>");
+        document.write("c = " + c + "<br>");
+    }
+
+    // BLOCK SCOPE
+    function blockScopeDemo() {
+        document.write("<h2>Block Scope</h2>");
+
+        if (true) {
+            var x = 100;     // NOT block-scoped
+            let y = 200;     // block-scoped
+            const z = 300;   // block-scoped
+
+            document.write("Inside block:<br>");
+            document.write("x = " + x + "<br>");
+            document.write("y = " + y + "<br>");
+            document.write("z = " + z + "<br>");
+        }
+
+        document.write("Outside block:<br>");
+        document.write("x = " + x + "<br>");
+        // y and z are not accessible here
+    }
+
+    // FUNCTION INVOCATION
+    showGlobalScope();
+    functionScopeDemo();
+    blockScopeDemo();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Web Page Example</title>
+    <style>
+        /* MOBILE-FIRST STYLING (default) */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+        }
+
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem;
+        }
+
+        main {
+            padding: 1rem;
+        }
+
+        section {
+            margin-bottom: 1rem;
+            background-color: #f0f0f0;
+            padding: 1rem;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        /* FLEXIBLE UNITS */
+        h1 {
+            font-size: 2rem;
+        }
+
+        p {
+            font-size: 1rem;
+        }
+
+        /* MEDIA QUERIES for larger screens */
+        @media (min-width: 600px) {
+            nav {
+                display: flex;
+                justify-content: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 0 1rem;
+            }
+
+            main {
+                display: flex;
+                gap: 1rem;
+            }
+
+            section {
+                flex: 1;
+            }
+        }
+
+        @media (min-width: 900px) {
+            body {
+                font-size: 1.1rem;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Responsive Website</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<main>
+    <section>
+        <h2>Section 1</h2>
+        <p>This section demonstrates a flexible, mobile-first layout.</p>
+    </section>
+
+    <section>
+        <h2>Section 2</h2>
+        <p>Resize the browser window to see the layout adapt using media queries.</p>
+    </section>
+</main>
+
+<footer>
+    &copy; 2025 Responsive Website. All rights reserved.
+</footer>
+
+</body>
+</html>

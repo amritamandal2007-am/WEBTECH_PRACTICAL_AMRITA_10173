@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Create and Manipulate Elements</title>
+
+    <style>
+        ul {
+            width: 300px;
+        }
+        li {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>DOM Element Manipulation</h1>
+
+<input type="text" id="itemText" placeholder="Enter item">
+<button onclick="addItem()">Add Item</button>
+<button onclick="removeItem()">Remove Last Item</button>
+
+<ul id="itemList">
+    <li>Item 1</li>
+    <li>Item 2</li>
+</ul>
+
+<script>
+    // Append a new child
+    function addItem() {
+        let text = document.getElementById("itemText").value;
+
+        if (text === "") {
+            alert("Please enter an item");
+            return;
+        }
+
+        let li = document.createElement("li");
+        li.innerHTML = text;
+
+        document.getElementById("itemList").appendChild(li);
+        document.getElementById("itemText").value = "";
+    }
+
+    // Remove a child
+    function removeItem() {
+        let list = document.getElementById("itemList");
+
+        if (list.lastElementChild) {
+            list.removeChild(list.lastElementChild);
+        } else {
+            alert("No items to remove");
+        }
+    }
+
+    // Modify an existing child
+    // (Click on any list item to modify it)
+    document.getElementById("itemList").addEventListener("click", function (event) {
+        if (event.target.tagName === "LI") {
+            event.target.innerHTML = event.target.innerHTML + " (Modified)";
+        }
+    });
+</script>
+
+</body>
+</html>

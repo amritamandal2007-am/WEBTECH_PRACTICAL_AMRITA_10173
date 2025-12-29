@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation using JavaScript</title>
+</head>
+<body>
+
+<h1>User Registration Form</h1>
+
+<form onsubmit="return validateForm()">
+
+    <!-- Name -->
+    <label>Name:</label><br>
+    <input type="text" id="name" oninput="checkName()"><br><br>
+
+    <!-- Email -->
+    <label>Email:</label><br>
+    <input type="text" id="email" oninput="checkEmail()"><br><br>
+
+    <!-- Password -->
+    <label>Password:</label><br>
+    <input type="password" id="password"><br><br>
+
+    <!-- Buttons -->
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+<script>
+    // oninput validation for name
+    function checkName() {
+        let name = document.getElementById("name").value;
+        if (name.length < 3) {
+            document.getElementById("name").style.border = "2px solid red";
+        } else {
+            document.getElementById("name").style.border = "2px solid green";
+        }
+    }
+
+    // oninput validation for email
+    function checkEmail() {
+        let email = document.getElementById("email").value;
+        if (email.includes("@")) {
+            document.getElementById("email").style.border = "2px solid green";
+        } else {
+            document.getElementById("email").style.border = "2px solid red";
+        }
+    }
+
+    // onsubmit validation
+    function validateForm() {
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let password = document.getElementById("password").value;
+
+        if (name === "" || email === "" || password === "") {
+            alert("All fields are required!");
+            return false;
+        }
+
+        if (password.length < 6) {
+            alert("Password must be at least 6 characters long!");
+            return false;
+        }
+
+        alert("Form submitted successfully!");
+        return true;
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show / Hide and Toggle Class</title>
+
+    <style>
+        .box {
+            width: 200px;
+            padding: 20px;
+            background-color: lightblue;
+            margin-top: 10px;
+        }
+
+        .highlight {
+            background-color: orange;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h1>JavaScript Show / Hide & Toggle Class</h1>
+
+<button onclick="showBox()">Show</button>
+<button onclick="hideBox()">Hide</button>
+<button onclick="toggleBox()">Toggle Show/Hide</button>
+<button onclick="toggleClass()">Toggle Highlight</button>
+
+<div id="myBox" class="box">
+    This is a box element
+</div>
+
+<script>
+    // Show element
+    function showBox() {
+        document.getElementById("myBox").style.display = "block";
+    }
+
+    // Hide element
+    function hideBox() {
+        document.getElementById("myBox").style.display = "none";
+    }
+
+    // Toggle show/hide
+    function toggleBox() {
+        let box = document.getElementById("myBox");
+        if (box.style.display === "none") {
+            box.style.display = "block";
+        } else {
+            box.style.display = "none";
+        }
+    }
+
+    // Toggle CSS class
+    function toggleClass() {
+        document.getElementById("myBox").classList.toggle("highlight");
+    }
+</script>
+
+</body>
+</html>
